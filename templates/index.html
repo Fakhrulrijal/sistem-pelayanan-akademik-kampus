@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Login Mahasiswa</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body class="login-page">
+
+<div class="login-wrapper">
+
+    <!-- BAGIAN KIRI -->
+    <div class="login-info">
+        <h1>SISTEM LAYANAN AKADEMIK UNISDA</h1>
+        <p>
+            Sistem layanan akademik mahasiswa untuk pengajuan KRS,
+            surat aktif, dan konsultasi dosen secara online.
+        </p>
+    </div>
+
+    <!-- BAGIAN KANAN (FORM LOGIN) -->
+    <div class="login-card">
+        <h2>Login Mahasiswa</h2>
+
+        <form method="POST">
+            <input type="text" name="nama" placeholder="Nama Mahasiswa" required>
+            <input type="text" name="nim" placeholder="NIM" required>
+            <input type="text" name="jurusan" placeholder="Jurusan / Prodi" required>
+
+            <button type="submit">Login</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>

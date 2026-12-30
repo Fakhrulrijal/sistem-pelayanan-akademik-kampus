@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Pengajuan KRS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="dashboard-page">
+
+    <div class="result-container">
+        <div class="success-icon">✅</div>
+        <h2>KRS Berhasil Diajukan</h2>
+        <p class="status-msg">{{ hasil.pesan }}</p>
+
+        <div class="summary-card">
+            <h3>Ringkasan Mata Kuliah</h3>
+            <hr>
+            <ul class="result-list">
+                {% for mk in hasil.mata_kuliah %}
+                <li>
+                    <span class="mk-info"><strong>{{ mk.kode }}</strong> - {{ mk.nama }}</span>
+                    <span class="mk-sks">{{ mk.sks }} SKS</span>
+                </li>
+                {% endfor %}
+            </ul>
+            <hr>
+            <div class="total-section">
+                <span>Total Kredit Semester:</span>
+                <span class="total-sks">{{ hasil.total_sks }} SKS</span>
+            </div>
+        </div>
+
+        <div class="result-actions">
+            <button onclick="window.print()" class="btn-print">Cetak Bukti</button>
+            <a href="/layanan" class="btn-home">Kembali ke Menu Utama</a>
+        </div>
+    </div>
+
+</body>
+</html>

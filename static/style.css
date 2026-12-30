@@ -1,0 +1,687 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body.login-page {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+
+    /* BACKGROUND FOTO */
+    background: 
+        linear-gradient(
+            rgba(0, 0, 0, 0.45),
+            rgba(0, 0, 0, 0.45)
+        ),
+        url("Picture1.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* Wrapper utama */
+.login-wrapper {
+    width: 85%;
+    max-width: 1100px;
+    height: 450px;
+    display: flex;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Bagian kiri */
+.login-info {
+    flex: 1;
+    background: rgba(234, 235, 234, 0.15);
+    color: #fff;
+    padding: 60px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-info h1 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.login-info p {
+    font-size: 15px;
+    line-height: 1.6;
+    max-width: 400px;
+}
+
+/* Card login kanan */
+.login-card {
+    width: 380px;
+    background: #fff;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.login-card h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.login-card input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.login-card button {
+    width: 100%;
+    padding: 12px;
+    background: #1abc9c;
+    border: none;
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.login-card button:hover {
+    background: #16a085;
+}
+
+/*layanan*/
+/* Styling khusus Dashboard */
+body.dashboard-page {
+    min-height: 100vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url("Picture1.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.dashboard-container {
+    width: 90%;
+    max-width: 900px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px); /* Efek kaca transparan */
+    padding: 40px;
+    border-radius: 15px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+}
+
+header h1 span {
+    color: #1abc9c; /* Warna hijau identitas */
+}
+
+header p {
+    margin-bottom: 40px;
+    opacity: 0.8;
+}
+
+/* Grid Menu */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+    margin-bottom: 30px;
+}
+
+.menu-item {
+    background: white;
+    padding: 30px 20px;
+    border-radius: 10px;
+    text-decoration: none;
+    color: #333;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.menu-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+}
+
+.menu-item .icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.menu-item h3 {
+    margin-bottom: 10px;
+    color: #1abc9c;
+}
+
+.menu-item p {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Tombol Logout */
+.logout-btn {
+    display: inline-block;
+    margin-top: 20px;
+    color: #ff4757;
+    text-decoration: none;
+    font-weight: bold;
+    border: 2px solid #ff4757;
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.logout-btn:hover {
+    background: #ff4757;
+    color: white;
+}
+
+/* krs.html*/
+/* Container Utama KRS */
+.krs-container {
+    width: 90%;
+    max-width: 700px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(15px);
+    padding: 30px;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    color: white;
+}
+
+.krs-container h2 {
+    margin-bottom: 10px;
+    color: #1abc9c;
+}
+
+/* List Mata Kuliah */
+.course-list {
+    margin: 25px 0;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* Card per Mata Kuliah */
+.course-card {
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+    padding: 15px 20px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.course-card:hover {
+    background: #fff;
+    transform: scale(1.02);
+}
+
+.course-card input[type="checkbox"] {
+    width: 20px;
+    height: 20px;
+    margin-right: 15px;
+    accent-color: #1abc9c;
+}
+
+.course-info {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    font-size: 15px;
+}
+
+.course-info .code {
+    font-weight: bold;
+    color: #1abc9c;
+    width: 80px;
+}
+
+.course-info .name {
+    flex: 1;
+    text-align: left;
+}
+
+.course-info .sks {
+    font-style: italic;
+    color: #777;
+}
+
+/* Tombol Aksi */
+.form-actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+.btn-submit {
+    background: #1abc9c;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-submit:hover {
+    background: #16a085;
+}
+
+.btn-back {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.7;
+    transition: 0.3s;
+}
+
+.btn-back:hover {
+    opacity: 1;
+    text-decoration: underline;
+}
+
+/* hasil_krs.html*/
+/* Container Hasil KRS */
+.result-container {
+    width: 90%;
+    max-width: 550px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    padding: 40px;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.2);
+    text-align: center;
+    color: white;
+}
+
+.success-icon {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.status-msg {
+    font-size: 14px;
+    opacity: 0.9;
+    margin-bottom: 30px;
+}
+
+/* Kartu Ringkasan (Kuitansi) */
+.summary-card {
+    background: white;
+    color: #333;
+    padding: 25px;
+    border-radius: 12px;
+    text-align: left;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+.summary-card h3 {
+    font-size: 18px;
+    margin-bottom: 15px;
+    color: #2c3e50;
+    text-align: center;
+}
+
+.summary-card hr {
+    border: 0;
+    border-top: 1px dashed #ccc;
+    margin: 15px 0;
+}
+
+.result-list {
+    list-style: none;
+    padding: 0;
+}
+
+.result-list li {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.mk-info {
+    flex: 1;
+    padding-right: 10px;
+}
+
+.total-section {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 16px;
+    color: #1abc9c;
+}
+
+/* Tombol Aksi */
+.result-actions {
+    margin-top: 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.btn-print {
+    background: #34495e;
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-print:hover {
+    background: #2c3e50;
+}
+
+.btn-home {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    opacity: 0.8;
+}
+
+.btn-home:hover {
+    text-decoration: underline;
+    opacity: 1;
+}
+
+/* Sembunyikan tombol saat print */
+@media print {
+    .result-actions, .dashboard-page::before {
+        display: none;
+    }
+    .result-container {
+        border: none;
+        box-shadow: none;
+    }
+}
+
+/*surat_aktif.html*/
+/* Styling Form Surat (Glassmorphism) */
+.surat-form {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.input-group {
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid rgba(255,255,255,0.3);
+    background: rgba(255,255,255,0.9);
+    color: #333;
+}
+
+/* Styling Kertas Surat Resmi */
+.kertas-surat {
+    background: white;
+    color: black;
+    width: 210mm; /* Ukuran A4 */
+    min-height: 297mm;
+    padding: 2cm;
+    margin: 20px auto;
+    box-shadow: 0 0 10px rgba(0,0,0,0.5);
+    font-family: "Times New Roman", Times, serif;
+}
+
+.kop-surat {
+    display: flex;
+    align-items: center;
+    border-bottom: 2px solid black;
+    padding-bottom: 5px;
+}
+
+.header-teks {
+    text-align: center;
+    flex: 1;
+}
+
+.header-teks h2 { margin: 0; font-size: 18pt; }
+.header-teks h3 { margin: 0; font-size: 14pt; }
+.header-teks p { margin: 0; font-size: 10pt; }
+
+.garis-tebal {
+    border-top: 1px solid black;
+    margin-top: 2px;
+    margin-bottom: 20px;
+}
+
+.isi-surat {
+    text-align: justify;
+    line-height: 1.6;
+}
+
+.isi-surat h4 {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14pt;
+}
+
+.nomor-surat {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.tabel-data {
+    margin: 20px 0 20px 40px;
+}
+
+.paragraf-surat {
+    text-indent: 40px;
+}
+
+.ttd-area {
+    float: right;
+    width: 250px;
+    margin-top: 50px;
+    text-align: center;
+}
+
+.no-print {
+    margin-top: 50px;
+    text-align: center;
+}
+
+.btn-ulang {
+    text-decoration: none;
+    color: #1abc9c;
+    font-weight: bold;
+}
+
+/* Pengaturan Cetak (Printer) */
+@media print {
+    body.dashboard-page {
+        background: none !important;
+    }
+    .kertas-surat {
+        margin: 0;
+        box-shadow: none;
+        width: 100%;
+    }
+    .no-print {
+        display: none;
+    }
+}
+
+/*from.konsultasi.html*/
+/* Penyesuaian Form Konsultasi */
+.consult-form {
+    text-align: left;
+    margin-top: 20px;
+}
+
+/* Membuat Program Studi dan Semester berdampingan */
+.form-row {
+    display: flex;
+    gap: 15px;
+}
+
+.form-row .input-group {
+    flex: 1;
+}
+
+/* Styling Input, Select, dan Textarea */
+.consult-form input, 
+.consult-form select, 
+.consult-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 1px;
+    border-radius: 8px;
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    background: rgba(255, 255, 255, 0.9);
+    font-size: 14px;
+    font-family: inherit;
+    transition: 0.3s;
+}
+
+.consult-form input:focus, 
+.consult-form select:focus, 
+.consult-form textarea:focus {
+    outline: none;
+    border-color: #1abc9c;
+    box-shadow: 0 0 8px rgba(26, 188, 156, 0.4);
+}
+
+/* Khusus untuk input Nama yang Readonly */
+.readonly-input {
+    background: rgba(200, 200, 200, 0.5) !important;
+    cursor: not-allowed;
+    color: #555;
+    font-weight: bold;
+}
+
+/* Mengatur tinggi textarea agar tidak bisa di-resize sembarangan */
+.consult-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Animasi sederhana saat form dibuka */
+.krs-container {
+    animation: fadeInDown 0.6s ease-out;
+}
+
+@keyframes fadeInDown {
+    from {
+        opacity: 0;
+        transform: translateY(-20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/*hasil_konsultasi.html*/
+/* Khusus untuk tampilan hasil dalam bentuk kartu */
+.result-card {
+    max-width: -90px; /* Lebih ramping agar terlihat persegi panjang vertikal */
+}
+
+.detail-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.detail-item .label {
+    color: #7f8c8d;
+    flex: 1;
+}
+
+.detail-item .value {
+    flex: 1.5;
+    text-align: right;
+    color: #2c3e50;
+}
+
+.highlight {
+    color: #1abc9c !important;
+    font-weight: bold;
+}
+
+.dashed-line {
+    border: 0;
+    border-top: 1px dashed #ddd;
+    margin: 15px 0;
+}
+
+.detail-group {
+    text-align: left;
+}
+
+.detail-group .label {
+    font-size: 13px;
+    color: #7f8c8d;
+    display: block;
+    margin-bottom: 5px;
+}
+
+.description-text {
+    background: #f9f9f9;
+    padding: 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    color: #444;
+    min-height: 60px;
+    border-left: 3px solid #1abc9c;
+}
+
+/* Optimasi Cetak */
+@media print {
+    .no-print {
+        display: none !important;
+    }
+    .dashboard-page {
+        background: white !important;
+    }
+    .result-card {
+        box-shadow: none;
+        border: 1px solid #eee;
+        margin: 0 auto;
+        backdrop-filter: none;
+        background: white;
+        color: black;
+    }
+}
+
+
+

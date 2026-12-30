@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hasil Pengajuan Konsultasi</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="dashboard-page">
+
+    <div class="krs-container result-card">
+        <div class="success-icon">📅</div>
+        <header>
+            <h2>Bukti Pengajuan Konsultasi</h2>
+            <p>Simpan atau cetak bukti jadwal ini</p>
+        </header>
+
+        <div class="summary-card">
+            <div class="detail-item">
+                <span class="label">Nama Mahasiswa</span>
+                <span class="value">{{ nama }}</span>
+            </div>
+            <div class="detail-item">
+                <span class="label">Program Studi</span>
+                <span class="value">{{ prodi }}</span>
+            </div>
+            <div class="detail-item">
+                <span class="label">Semester</span>
+                <span class="value">{{ semester }}</span>
+            </div>
+            <hr class="dashed-line">
+            <div class="detail-item">
+                <span class="label">Dosen Pembimbing</span>
+                <span class="value"><strong>{{ dosen }}</strong></span>
+            </div>
+            <div class="detail-item">
+                <span class="label">Jadwal</span>
+                <span class="value highlight">{{ jadwal }}</span>
+            </div>
+            <hr class="dashed-line">
+            <div class="detail-group">
+                <span class="label">Deskripsi Konsultasi:</span>
+                <p class="description-text">{{ deskripsi }}</p>
+            </div>
+        </div>
+
+        <div class="form-actions no-print">
+            <button onclick="window.print()" class="btn-submit">Cetak Bukti</button>
+            <a href="/layanan" class="btn-back">Kembali ke Menu Utama</a>
+        </div>
+    </div>
+
+</body>
+</html>

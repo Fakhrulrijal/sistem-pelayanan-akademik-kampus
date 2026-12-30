@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pengisian KRS</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="dashboard-page">
+
+    <div class="krs-container">
+        <header>
+            <h2>📘 Pengisian KRS</h2>
+            <p>Pilih mata kuliah untuk semester ini</p>
+        </header>
+
+        <form method="post" class="krs-form">
+            <div class="course-list">
+                {% for mk in mata_kuliah %}
+                <label class="course-card">
+                    <input type="checkbox" name="mata_kuliah" value="{{ mk.kode }}">
+                    
+                    <div class="course-info">
+                        <span class="code">{{ mk.kode }}</span>
+                        <span class="name">{{ mk.nama }}</span>
+                        <span class="sks">{{ mk.sks }} SKS</span>
+                    </div>
+                </label>
+                {% endfor %}
+            </div>
+
+            <div class="form-actions">
+                <button type="submit" class="btn-submit">Ajukan KRS Sekarang</button>
+                <a href="/layanan" class="btn-back">Kembali ke Menu Utama</a>
+            </div>
+        </form>
+    </div>
+
+</body>
+</html>

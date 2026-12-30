@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu Layanan Akademik</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="dashboard-page">
+
+<div class="dashboard-container">
+    <header>
+        <h2>Selamat Datang, <span>{{ session.nama }}</span></h2>
+        <p class="subtitle">Silakan pilih layanan akademik</p>
+    </header>
+
+    <div class="menu-grid">
+        <a href="/krs" class="menu-item">
+            <div class="icon">📘</div>
+            <h3>Pengisian KRS</h3>
+            <p>Ajukan dan kelola mata kuliah</p>
+        </a>
+
+        <a href="/surat-aktif" class="menu-item">
+            <div class="icon">📄</div>
+            <h3>Surat Aktif</h3>
+            <p>Pengajuan surat aktif mahasiswa</p>
+        </a>
+
+        <a href="/konsultasi" class="menu-item">
+            <div class="icon">💬</div>
+            <h3>Konsultasi</h3>
+            <p>Ajukan konsultasi dengan dosen</p>
+        </a>
+    </div>
+
+    <a href="/logout" class="logout-btn">Logout</a>
+</div>
+
+</body>
+</html>
